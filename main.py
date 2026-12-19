@@ -1,7 +1,7 @@
 LINE = (
-    "I didn't vanish: I moved in with the taxi driver. He keeps me in the "
-    "back seat all year; you only remember me once the sky starts crying, "
-    "then shake me like a wet rug."
+    "I didn't vanish: I moved in with the taxi driver, who keeps me in his "
+    "back seat all year, while you only remember me when the sky cries and "
+    "shake me like a wet rug."
 )
 
 
